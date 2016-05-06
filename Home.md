@@ -1,3 +1,9 @@
 Welcome to the PurpleAmerica wiki!
 
-### Hello
+### In progress 
+
+Team Members: 
+
+* hcps-chatterjs
+* hcps-larochesp
+* hcps-larkinch
